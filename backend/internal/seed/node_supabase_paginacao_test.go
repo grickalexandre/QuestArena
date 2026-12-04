@@ -13,7 +13,7 @@ func TestPaginacaoQuestions(t *testing.T) {
 	if len(qs) != 20 {
 		t.Fatalf("want 20 questions, got %d", len(qs))
 	}
-	wantCorrect := []int{0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 1, 3}
+	wantCorrect := []int{0, 3, 1, 2, 2, 0, 3, 1, 0, 2, 3, 0, 1, 1, 3, 1, 0, 3, 2, 1}
 	for i, d := range qs {
 		if d.text == "" {
 			t.Errorf("q%d: empty text", i+1)
