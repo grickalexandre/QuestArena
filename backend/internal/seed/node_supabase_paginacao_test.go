@@ -24,14 +24,14 @@ func TestPaginacaoQuestions(t *testing.T) {
 		if d.correctIndex != wantCorrect[i] {
 			t.Errorf("q%d: want correct %d, got %d", i+1, wantCorrect[i], d.correctIndex)
 		}
-		if d.timeLimitSec != timeLimitOneMinThirty {
-			t.Errorf("q%d: want %ds, got %ds", i+1, timeLimitOneMinThirty, d.timeLimitSec)
+		if d.timeLimitSec != timeLimitOneMin {
+			t.Errorf("q%d: want %ds, got %ds", i+1, timeLimitOneMin, d.timeLimitSec)
 		}
 		q := d.toQuestion("quiz", i)
 		if q.Type != models.QuestionMultipleChoice {
 			t.Errorf("q%d: want multiple choice", i+1)
 		}
-		if q.TimeLimitSec != timeLimitOneMinThirty {
+		if q.TimeLimitSec != timeLimitOneMin {
 			t.Errorf("q%d: stored time %d", i+1, q.TimeLimitSec)
 		}
 	}

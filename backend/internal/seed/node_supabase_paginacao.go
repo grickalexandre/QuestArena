@@ -10,7 +10,7 @@ import (
 const (
 	paginacaoQuizPrefix = "seed-node-supabase-paginacao-"
 	paginacaoTitle      = "Quest 13 — Node + Supabase: paginação, filtro e busca"
-	paginacaoDesc       = "20 objetivas (1 min 30 s): grid dinâmico do projeto meu-node-supabase — sentinela, fetch, query string, ilike, ordenação e fluxo Tela → API → Banco → Tela. Valor total 10,0 (20 × 0,5)."
+	paginacaoDesc       = "20 objetivas (1 min): grid dinâmico do projeto meu-node-supabase — sentinela, fetch, query string, ilike, ordenação e fluxo Tela → API → Banco → Tela. Valor total 10,0 (20 × 0,5)."
 )
 
 func paginacaoPack() pack {
@@ -37,7 +37,7 @@ func pagMC(text string, options []string, correct int) draftQuestion {
 		text:         text,
 		options:      options,
 		correctIndex: correct,
-		timeLimitSec: timeLimitOneMinThirty,
+		timeLimitSec: timeLimitOneMin,
 	}
 }
 
