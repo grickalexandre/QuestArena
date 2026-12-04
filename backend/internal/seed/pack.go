@@ -10,9 +10,10 @@ import (
 )
 
 const (
-	timeLimitOneMin  = 60
-	timeLimitTwoMin  = 120
-	timeLimitFiveMin = 300
+	timeLimitOneMin       = 60
+	timeLimitOneMinThirty = 90
+	timeLimitTwoMin       = 120
+	timeLimitFiveMin      = 300
 )
 
 type draftQuestion struct {
@@ -197,5 +198,8 @@ func EnsureAll(ctx context.Context, st store.Store, teacherID string) {
 	}
 	if err := EnsureEnadeRevisaoQuiz(ctx, st, teacherID); err != nil {
 		log.Printf("seed enade revisao quiz: %v", err)
+	}
+	if err := EnsurePaginacaoQuiz(ctx, st, teacherID); err != nil {
+		log.Printf("seed node supabase paginacao quiz: %v", err)
 	}
 }
